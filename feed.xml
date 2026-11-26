@@ -4,10 +4,17 @@
     <title>TypeScript &amp; Node.js Architects Hub</title>
     <link>https://typescript-nodejs-architects-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 25 Nov 2026 07:25:01 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 26 Nov 2026 06:05:51 GMT</lastBuildDate>
     <atom:link href="https://typescript-nodejs-architects-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/javascript Global Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/javascript/</link>
+      <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-node-js-architects-hub-reddit-9-2026-11-26</guid>
+      <pubDate>Thu, 26 Nov 2026 06:05:51 GMT</pubDate>
+      <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: Discussions, releases, frameworks, and architecture patterns from across the JavaScript and ECMAScript ecosystem.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Rust Language News &amp; Updates (Telegram)</title>
       <link>https://t.me/rust_lang_news</link>
       <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-node-js-architects-hub-telegram-8-2026-11-25</guid>
@@ -174,13 +181,6 @@
       <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-nodejs-architects-hub-telegram-20261027-1-2026-10-27</guid>
       <pubDate>Tue, 27 Oct 2026 06:06:14 GMT</pubDate>
       <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: Breaking technology news, startup funding rounds, Big Tech earnings, and Silicon Valley analysis.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Technology &amp; Science Discord (Discord)</title>
-      <link>https://discord.gg/tech</link>
-      <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-nodejs-architects-hub-discord-20261026-1-2026-10-26</guid>
-      <pubDate>Mon, 26 Oct 2026 06:52:28 GMT</pubDate>
-      <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: Global discussion server for engineering disciplines, scientific methodology, and emerging tech.</description>
     </item>
   </channel>
 </rss>
