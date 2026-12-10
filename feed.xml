@@ -4,10 +4,17 @@
     <title>TypeScript &amp; Node.js Architects Hub</title>
     <link>https://typescript-nodejs-architects-hub.netlify.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 07:05:17 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:20:37 GMT</lastBuildDate>
     <atom:link href="https://typescript-nodejs-architects-hub.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                <item>
+                                                                                                                                                                                                                                                                                    <item>
+      <title>📅 Today's Fresh Pick: r/webdev Builders Hub (Reddit)</title>
+      <link>https://www.reddit.com/r/webdev/</link>
+      <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-node-js-architects-hub-reddit-17-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:20:37 GMT</pubDate>
+      <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: A community dedicated to all things web development, client and server-side architectures, and UI/UX design.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: r/cpp High Performance Systems (Reddit)</title>
       <link>https://www.reddit.com/r/cpp/</link>
       <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-node-js-architects-hub-reddit-16-2026-12-09</guid>
@@ -173,13 +180,6 @@
       <link>https://news.ycombinator.com</link>
       <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-nodejs-architects-hub-forum-20261029-1-2026-11-08</guid>
       <pubDate>Sun, 08 Nov 2026 06:18:48 GMT</pubDate>
-      <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: Hacker News Community (Forum)</title>
-      <link>https://news.ycombinator.com</link>
-      <guid isPermaLink="false">https://typescript-nodejs-architects-hub.netlify.app/#typescript-nodejs-architects-hub-forum-20261029-1-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 06:05:45 GMT</pubDate>
       <description>Newly verified community added to TypeScript &amp; Node.js Architects Hub: Y Combinator's flagship intellectual community discussing software engineering, science, and startup mechanics.</description>
     </item>
   </channel>
